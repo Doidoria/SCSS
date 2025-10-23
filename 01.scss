@@ -1,0 +1,47 @@
+$size :400px; // 전역변수
+
+.container{
+    border:1px solid;
+    width: $size;
+    ul{
+        border : 1px solid white;
+        margin: 5px;
+        padding: 10px;
+        list-style: none;
+        width: 200px;
+        li{
+            border: 1px solid red;
+            width: 200px;
+            min-height: 35px;
+            margin: 5px;
+            padding: 5px;
+            line-height: 35px;
+        }
+        .name, .age{font-weight: bold;}
+        .name{color: green;}
+        .age{color: orangered;}
+    }
+}
+.container2{
+    .btn{
+        border: 1px solid;
+        background-color: red;
+        width: 100px;
+        margin: 5px;
+        padding: 5px 10px;
+        text-align: center;
+        text-decoration: none;
+        color: #000;
+        cursor: pointer;
+        // & : 상위 선택자 (여기서는 .btn)
+        &.active{
+            color: #fff;
+            background-color: green;
+        }
+    }
+    .fs{
+        &-small{ font-size: .7rem;}
+        &-medium{ font-size: .9rem;}
+        &-large{ font-size: 1.2rem;}
+    }
+}
